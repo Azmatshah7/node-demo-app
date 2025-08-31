@@ -1,5 +1,12 @@
 h1{
     color: "red";
+<<<<<<< HEAD
     background-color: "black";
     border: 1 px solid black;
+=======
+border:2px solid yellow;
+}
+h2{
+    color: "green"
+>>>>>>> login-feature
 }
